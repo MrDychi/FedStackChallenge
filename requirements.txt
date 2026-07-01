@@ -1,0 +1,6 @@
+# assignment 1 requirements
+# (none)
+
+# assignment 2 requirements
+pandas==3.0.4
+reportlab==5.0.0
